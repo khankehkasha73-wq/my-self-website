@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact Form</title>
+
+<style>
+
+    *{
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+} 
+ 
+ body{
+     background-color: #7fd5f4;
+}
+
+header{
+    background-color: #7fd5f4;
+    height: 95px;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    display:flex;
+
+    
+}
+
+.heading{
+    color:red;
+    margin: 0;
+    font-size: 42px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;}
+
+    .logo{
+    position: absolute;
+   left:20px; }
+
+    .logo img{
+        width:90px;
+        height:95;
+
+    }
+
+    .logo2{
+    position: absolute;
+    right:20px;
+    }
+
+    .logo2 img{
+        width:90px;
+        height:90px;
+    }
+
+nav {
+    background-color: #20982c;
+    padding:15px 0;
+    width:100%;
+}
+  
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-start; /* center me items */
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    padding: 12px 18px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: orange;
+    border-radius: 5px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background:  #fff;;
+}
+
+.container {
+    width: 700px;
+    margin: auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.form-row {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 15px;
+}
+
+.form-group {
+    width: 100%;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+textarea {
+    height: 100px;
+}
+
+.captcha-box {
+    background: black;
+    color: white;
+    display: inline-block;
+    padding: 5px 15px;
+    margin: 10px 0;
+}
+
+button {
+    padding: 10px 20px;
+    border: 1px solid black;
+    background: white;
+    cursor: pointer;
+    letter-spacing: 5px;
+}
+
+button:hover {
+    background: black;
+    color: white;
+}
+
+.red-box{
+    
+    border-radius: 5px;
+    background-color: darkgreen;
+    color:white;
+    text-align:center;
+    justify-content: center;
+
+      
+        padding: 5px;
+        margin-top: 0px;
+        width: 55%;
+        margin-left: auto;
+        margin-right: auto;
+        border-radius: 8px;
+        font-size: 24px;
+        line-height: 1.1;  
+        margin-bottom: 20px;
+}
+
+.green-box{
+    
+    border-radius: 5px;
+    background-color: darkred;
+    color:white;
+    text-align:center;
+    justify-content: center;
+
+       line-height: 1.1;  
+        padding: 0px;
+        margin-top: 20px;
+        width: 55%;
+        margin-left: auto;
+        margin-right: auto;
+        border-radius: 8px;
+        font-size: 22px;
+}
+
+
+.contact {background:  #0b821b;
+                  padding: 50px 60px;
+                 color: white;}
+
+.contact-title { text-align: center;
+                 font-size: 30px;
+                 font-weight: 100;
+                 margin-bottom: 40px;}
+
+.contact-container { display: flex;
+                     justify-content: space-between;
+                     gap: 50px;}
+
+.address {width: 40%;}
+
+.address h3 {margin-bottom: 20px;
+             font-size: 25px;
+             font-weight: 100;
+             text-align: center;}
+
+.address p {margin-bottom: 12px;
+            font-size: 18px;}
+
+.location-btn {margin-top: 15px;
+               background: #2a66ff;
+               color: white;
+               padding: 8px 14px;
+               border: none;
+               border-radius: 5px;
+               cursor: pointer;}
+
+
+.message {width: 55%;}
+
+.message h3 {margin-bottom: 20px;  
+             font-size: 25px;
+            font-weight: 100;
+             text-align: center;}
+
+.message form{display: flex;
+             flex-direction: column;}
+
+.message input,
+.message textarea {margin-bottom: 15px;
+                   padding: 10px;
+                   border: 1.5px solid black;
+                   background: transparent;
+                   color: white;
+                   border-radius: 4px;
+                   font-size: 14px;}
+
+.message textarea { height: 100px;}
+
+.message button { width: 120px;
+                  padding: 8px;
+                  background: transparent;
+                  border: 1px solid white;
+                  color: white;
+                  letter-spacing: 3px;
+                  cursor: pointer;}
+
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.copyright {
+    font-size: 13px;
+}
+</style>
+
+</head>
+<body>
+
+     <header>
+    
+        <div class="logo">
+            <img src="D:\dip\logo.png" alt="Digital India Portal Logo">
+        </div>
+        <div class="heading">
+            <h1>Digital India Portal</h1>
+        </div>
+        
+        
+        <div class="logo2">
+            <img src="D:\dip\logof2.png" alt="Digital India Portal Logo">
+        </div>
+         </header>
+         <nav>
+           
+            <ul>
+        <li><a href="D:\dip\kehkasha-index.html">Home</a></li>
+        <li><a href="D:\dip\About us.html">About</a></li>
+        <li><a href="D:\dip\service page.html">Services</a></li>
+         <li><a href="#">Download</a></li>
+          <li><a href="#">Franchise Registration</a></li>
+           <li><a href="#">Training Menual</a></li>
+         <li><a href="#">Privacy Policy</a></li>
+        <li><a href="D:\dip\contact us.html">Contact Us</a></li>
+         <li><a href="D:\dip\Login.html">Login</a></li>
+    </ul>
+</nav>
+        
+   
+<div class="container">
+    <h2>Contact Us</h2>
+
+    <div class="form-row">
+        <div class="form-group">
+            <label>Name</label>
+            <input type="text" placeholder="Enter Your Name">
+        </div>
+
+        <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter Your Email Address">
+        </div>
+    </div>
+
+    <div class="form-row">
+        <div class="form-group">
+            <label>Mobile No</label>
+            <input type="text" placeholder="Enter Your Mobile No">
+        </div>
+
+        <div class="form-group">
+            <label>City</label>
+            <input type="text" placeholder="Enter Your City">
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label>Message</label>
+        <textarea placeholder="Message"></textarea>
+    </div>
+
+    <div>
+        <label>CAPTCHA</label><br>
+        <div class="captcha-box">26 - 7 =</div>
+        <input type="text" placeholder="Enter CAPTCHA">
+    </div>
+
+    <br>
+    <button>SUBMIT</button>
+</div>
+
+<div class="red-box">
+    <p>आप सभी को सावधान किया जाता है की डिजिटल इंडिया पोर्टल ने अभी तक किसी भी सर्विस के लिए कोई पैसा नहीं लिया है और ना किसी सर्विस के लिए कोई पैसा लिया जा रहा है डिजिटल इंडिया पोर्टल आपको अवगत करा रहा है कि बाजार में डिजिटल इंडिया पोर्टल के नाम पर बहुत से लोग ठगी कर रहे हैं आपसे निवेदन रहेगा कि किसी को भी किसी भी प्रकार का शुल्क ना दें क्योंकि डिजिटल इंडिया पोर्टल की सभी सेवाएं निशुल्क प्रदान की जा रही है अगर आपसे कोई पैसे की मांग कर रहा है तो आप उसकी सूचना ऊपर दिए गए नंबरों पर अथवा ईमेल पर डिजिटल इंडिया पोर्टल के साथ साझा करें</p>
+</div>
+
+<div class="green-box">
+    <p>
+        हम आपसे अनुरोध करते हैं कि डिजिटल इंडिया पोर्टल द्वारा प्रदान की जा रही अन्य सुविधाएं जैसे पैन कार्ड, बिजली बिल का भुगतान, मोबाइल रिचार्ज, डीटीएच रिचार्ज, GST रजिस्ट्रेशन, ITR फाइलिंग जैसी अन्य सुविधाओं का भी आप लाभ उठाएं और हम आपको भरोसा दिलाते हैं कि भविष्य में डिजिटल इंडिया पोर्टल आपको और भी सुविधाएं प्रदान करेगा डिजिटल इंडिया पोर्टल के साथ जुड़े रहने के लिए धन्यवाद
+    </p>
+</div>
+
+ <!--left section-->
+      <section class="contact">
+        <h2 class="contact-title">Get In Touch</h2>
+        <div class="contact-container">
+
+        <div class="address">
+            <h3>ADDRESS</h3>
+            <p>+91 9368372889</p>
+            <p>+91 9368398663</p>
+            <p>+91 9368546898</p>
+            <p>info@digitalindiaportal.co.in</p>
+            <p>helpdigitalindiaportal@gmail.com</p>
+            <p>DIGITAL INDIA PORTAL,<br>
+               CAREER KNOWLEDGE PARK COMPLEX,<br>
+               FIRST FLOOR, SHOP NO 11, OM PLAZA<br>
+               Near Block Daurala, Meerut, Uttar Pradesh - 250221</p>
+            <button class="location-btn">View Location</button>
+        </div>
+
+        <div class="message">
+            <h3>SEND US A MESSAGE</h3>
+            <form>
+                <input type="text" placeholder="Name" required><br>
+                <input type="email" placeholder="Email" required><br>
+                <input type="tel" placeholder="Telephone"><br>
+                <textarea placeholder="Message" rows="6" required></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+        </div>
+    </section>
+    
+    </main>
+    <footer>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Disclaimer</a>
+            <a href="#">Refund and Cancelation Policy</a>
+        </div>
+        <p class="copyright">
+            © 2017-2026 Digital India Portal. All rights reserved
+        </p>
+    </footer>
+
+
+</body>
+</html>
